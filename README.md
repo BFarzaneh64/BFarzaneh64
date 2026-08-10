@@ -60,9 +60,6 @@ Contemporary Arabic Literature
 Research Methodology
 Graduate and doctoral research supervision
 🌐 Academic Profile
-
-📄 Full Academic CV
-
 Research Philosophy
 
 My research focuses on understanding the Arabic linguistic tradition within its historical and intellectual contexts while also exploring its relevance to modern linguistic scholarship.
